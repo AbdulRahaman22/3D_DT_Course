@@ -355,7 +355,7 @@ display: none;
 <div id="midterm-assignment-answer-sheet" class="section level1">
 <h1>Midterm Assignment – Answer Sheet</h1>
 <p><strong>Student name:</strong> Yakubu Abdul Rahaman (Student ID:
-3297624) <strong>Date:</strong> Not specified in report</p>
+3297624) <strong>Date:</strong> 16 December 2026</p>
 <div id="preparation-existing-digital-twins" class="section level2">
 <h2>Preparation: existing Digital Twins</h2>
 <div id="example-1-virtual-gothenburg-sweden" class="section level3">
@@ -508,7 +508,6 @@ hotspots?</li>
 reduce flood risk most effectively?</li>
 </ul>
 <p><strong>Who are your target audience and stakeholders?</strong></p>
-<p>Add one row for each stakeholder.</p>
 <table style="width:100%;">
 <colgroup>
 <col width="16%" />
@@ -584,16 +583,6 @@ accessibility</td>
 </table>
 <p><strong>Summary of the user requirements: what are the expected
 outcomes and measurements?</strong></p>
-<p><em>Note</em>: this is not related to the performance of the Digital
-Twin nor to the quality of your work. Think of what are the users
-expectations and what are the things they want to see in the Digital
-Twin.</p>
-<p>Users expect an interactive LoD1 settlement model, flood-risk and
-terrain layers, drainage coverage and condition, exposed buildings and
-roads, and comparisons between existing and proposed drainage
-interventions. Monitoring should track flood incidents, settlement
-expansion and intervention effectiveness. Stakeholder literacy ratings
-above are proposed estimates, not survey findings.</p>
 <p><strong>How will you measure these outcomes?</strong></p>
 <p>Define a few SMART indicators. Each indicator must be Specific,
 Measurable, Achievable, Realistic and Timely.</p>
@@ -659,9 +648,6 @@ comparable conditions</td>
 </tr>
 </tbody>
 </table>
-<p><em>Measurement units and frequencies are proposed SMART operational
-definitions; the report does not specify them.</em></p>
-<p>Add as many indicators as you need.</p>
 </div>
 </div>
 <div id="collection-and-interactions" class="section level2">
@@ -766,9 +752,6 @@ information</td>
 </tr>
 </tbody>
 </table>
-<p><em>Availability is indicative, not verified acquisition. The report
-names providers but does not supply URLs.</em></p>
-<p>Add as many datasets as you need.</p>
 </div>
 </div>
 <div id="process-and-analysis" class="section level2">
@@ -798,25 +781,11 @@ imagery.</p>
 </div>
 <div id="flowchart" class="section level3">
 <h3>3.3 Flowchart</h3>
+<p><a href="figures/flow%20chart.png">Flow Chart of the Digital
+Twin</a></p>
 <p>Show the relationships and processes that need to occur in your
 Digital Twin. Save an image in <code>figures/</code> or write the
 flowchart in <a href="https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams">Mermaid</a>.</p>
-<pre class="mermaid"><code>flowchart TD
- A[Problem definition] --&gt; B[Data acquisition: OSM, DEM, imagery, surveys, rainfall]
- B --&gt; C[Cleaning, validation and CRS harmonization]
- C --&gt; D[PostGIS spatial database]
- D --&gt; E[Drainage mapping]
- D --&gt; F[Terrain and hydrological analysis]
- D --&gt; G[LoD1 model generation]
- E --&gt; H[Flood hotspot and exposure assessment]
- F --&gt; H
- H --&gt; I[Intervention scenarios]
- G --&gt; J[Service publication: WMS, WFS, CityJSON, 3D Tiles]
- I --&gt; J
- J --&gt; K[Web dashboard and digital twin interface]
- K --&gt; L[Planning and decision support]
- L --&gt; M[Monitoring and updated observations]
- M --&gt; D</code></pre>
 </div>
 <div id="methods-and-tools" class="section level3">
 <h3>3.4 Methods and tools</h3>
@@ -892,23 +861,14 @@ flowchart in <a href="https://docs.github.com/en/get-started/writing-on-github/w
 </tr>
 </tbody>
 </table>
-<p>The report prefers a service-oriented architecture over a
-desktop-only QGIS solution. Specific software choices beyond those named
-in the report are proposed.</p>
 </div>
 </div>
 <div id="insights" class="section level2">
 <h2>4. Insights</h2>
 <div id="ui-mockup" class="section level3">
 <h3>4.1 UI mockup</h3>
-<p>Create the mockup by hand, in Figma or with a similar tool, and save
-an image in <code>figures/</code>.</p>
-<div class="float">
-<img role="img" aria-label="UI mockup of the Digital Twin" src="figures/ui-mockup.png" alt="UI mockup of the Digital Twin" />
-<div class="figcaption">UI mockup of the Digital Twin</div>
-</div>
-<p><em>Source: proposed dashboard layout, page 12 of the attached
-report.</em></p>
+<p><a href="figures/UI%20mockup.png">UI mockup of the Digital
+Twin</a></p>
 </div>
 <div id="user-interaction-and-expected-outcomes" class="section level3">
 <h3>4.2 User interaction and expected outcomes</h3>
@@ -929,13 +889,6 @@ drainage-focused model, flood-risk maps and indicators, intervention
 scenarios and a prototype dashboard. These are intended outputs, not
 completed or validated results.</p>
 </div>
-</div>
-<div id="source" class="section level2">
-<h2>Source</h2>
-<p>Yakubu Abdul Rahaman. <em>Digital Twin for Drainage Infrastructure
-Planning and Flood Management in Jengbayiri, an Informal Urban
-Settlement in Wa Municipality, Ghana.</em> Attached project report,
-pp. 1–14.</p>
 </div>
 </div>
 
