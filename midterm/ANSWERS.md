@@ -55,7 +55,6 @@ Develop a plan-driven digital twin that integrates terrain, drainage, buildings,
 
 **Who are your target audience and stakeholders?**
 
-Add one row for each stakeholder.
 
 | Stakeholder | Who are they? | What would make them happy? | What do they demand from a Digital Twin? | Geoinformation literacy (low / medium / high) | Domain knowledge of the theme (low / medium / high) |
 | --- | --- | --- | --- | --- | --- |
@@ -83,9 +82,7 @@ Define a few SMART indicators. Each indicator must be Specific, Measurable, Achi
 | Intervention effectiveness | Change in exposed building count relative to baseline under comparable conditions | % reduction | Before and after each intervention |
 | Road exposure | Road length intersecting flood-prone zones | m | Each scenario |
 
-*Measurement units and frequencies are proposed SMART operational definitions; the report does not specify them.*
 
-Add as many indicators as you need.
 
 ## 2. Collection and Interactions
 
@@ -105,7 +102,6 @@ Explain which data you need, whether it is available, and whether it is open sou
 | Rainfall | Flood analysis and event comparison | Partly | Source-dependent | Meteorological department | Request rainfall records in CSV |
 | Building heights, facilities and population | 3D modelling and exposure assessment | Partly | Not specified | Field verification / source to be confirmed | Collect or request suitable records; protect household information |
 
-*Availability is indicative, not verified acquisition. The report names providers but does not supply URLs.*
 
 
 ## 3. Process and Analysis
@@ -119,7 +115,7 @@ The DEM supplies elevation, slope, flow direction and accumulation. These output
 Acquire and clip data to the study area; clean, validate and harmonize coordinate systems; create a spatial database; map drainage channels; derive terrain and hydrological indicators; generate LoD1 building blocks using approximate heights; identify flood hotspots and assess exposure; compare drainage scenarios; publish services and develop the dashboard. Flood depth and hydraulic intervention effects require suitable additional data and modelling, which the report does not specify. Protect sensitive survey records and proprietary imagery.
 
 ### 3.3 Flowchart 
-[Flow Chartof the Digital Twin](figures/flow chart.png)
+[Flow Chart of the Digital Twin](figures/flow chart.png)
 
 Show the relationships and processes that need to occur in your Digital Twin. Save an image in `figures/` or write the flowchart in [Mermaid](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
 
@@ -142,10 +138,9 @@ Show the relationships and processes that need to occur in your Digital Twin. Sa
 
 ### 4.1 UI mockup
 
+[UI mockup of the Digital Twin](figures/UI mockup.png)
 
 
-
-*Source: proposed dashboard layout, page 12 of the attached report.*
 
 ### 4.2 User interaction and expected outcomes
 
@@ -157,7 +152,3 @@ Users can pan, zoom and explore the 3D settlement, toggle layers, query individu
 
 Expected outcomes include identification of flood hotspots, exposed buildings and roads, drainage gaps and priority investment locations; improved development control and emergency preparedness; evidence for community advocacy; and monitoring of intervention effectiveness. If full web deployment is not feasible, the fallback is a 3D drainage-focused model, flood-risk maps and indicators, intervention scenarios and a prototype dashboard. These are intended outputs, not completed or validated results.
 
-
-## Source
-
-Yakubu Abdul Rahaman. *Digital Twin for Drainage Infrastructure Planning and Flood Management in Jengbayiri, an Informal Urban Settlement in Wa Municipality, Ghana.* Attached project report, pp. 1–14.
